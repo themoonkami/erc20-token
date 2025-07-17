@@ -1,0 +1,15 @@
+[submodule "FOUNDRY CODES/lib/forge-std"]
+	path = FOUNDRY CODES/lib/forge-std
+	url = https://github.com/foundry-rs/forge-std
+[submodule "FOUNDRY CODING/Simple Storage/lib/forge-std"]
+	path = FOUNDRY CODING/Simple Storage/lib/forge-std
+	url = https://github.com/foundry-rs/forge-std
+[submodule "FOUNDRY CODING/Fund Me/lib/forge-std"]
+	path = FOUNDRY CODING/Fund Me/lib/forge-std
+	url = https://github.com/foundry-rs/forge-std
+[submodule "FOUNDRY CODING/Fund Me/lib/chainlink-brownie-contracts"]
+	path = FOUNDRY CODING/Fund Me/lib/chainlink-brownie-contracts
+	url = https://github.com/smartcontractkit/chainlink-brownie-contracts
+[submodule "FOUNDRY CODING/Fund Me/lib/foundry-devops"]
+	path = FOUNDRY CODING/Fund Me/lib/foundry-devops
+	url = https://github.com/Cyfrin/foundry-devops
